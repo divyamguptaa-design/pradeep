@@ -15,14 +15,16 @@ export function Container({
 export function PrimaryButton({
   href,
   children,
+  className = "",
 }: {
   href: string;
   children: ReactNode;
+  className?: string;
 }) {
   return (
     <Link
       href={href}
-      className="inline-flex items-center justify-center gap-2 rounded-full bg-brand-red px-6 py-3 text-sm font-bold text-white transition duration-200 hover:-translate-y-0.5 hover:bg-brand-red-dark"
+      className={`inline-flex items-center justify-center gap-2 rounded-full bg-brand-red px-6 py-3 text-sm font-bold text-white transition duration-200 hover:-translate-y-0.5 hover:bg-brand-red-dark ${className}`}
     >
       {children}
       <ArrowRightIcon className="h-4 w-4" />
@@ -33,14 +35,16 @@ export function PrimaryButton({
 export function SecondaryButton({
   href,
   children,
+  className = "",
 }: {
   href: string;
   children: ReactNode;
+  className?: string;
 }) {
   return (
     <Link
       href={href}
-      className="inline-flex items-center justify-center rounded-full border border-black/10 bg-white px-6 py-3 text-sm font-bold text-brand-charcoal shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-brand-red/35 hover:text-brand-red"
+      className={`inline-flex items-center justify-center rounded-full border border-black/10 bg-white px-6 py-3 text-sm font-bold text-brand-charcoal shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-brand-red/35 hover:text-brand-red ${className}`}
     >
       {children}
     </Link>

@@ -53,20 +53,36 @@ export function HeroSection() {
             alt=""
             fill
             sizes="100vw"
-            className="object-cover object-center opacity-80 blur-[4px]"
+            className="object-contain object-center opacity-80 blur-[4px]"
             aria-hidden="true"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(255,252,250,0.18)_0%,rgba(255,248,246,0.2)_36%,rgba(255,244,241,0.18)_68%,rgba(255,246,243,0.24)_100%)]" />
+          <Image
+            src="/brand/hero-mobile-bg.png"
+            alt=""
+            fill
+            sizes="100vw"
+            className="block object-cover object-center opacity-95 blur-0 sm:hidden"
+            aria-hidden="true"
+          />
+          <Image
+            src="/brand/hero-office-bg.jpg"
+            alt=""
+            fill
+            sizes="100vw"
+            className="hidden object-contain object-center opacity-80 blur-[4px] sm:block"
+            aria-hidden="true"
+          />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(255,250,248,0.72)_0%,rgba(255,250,248,0.68)_55%,rgba(255,250,248,0.6)_100%)] sm:bg-[linear-gradient(90deg,rgba(255,252,250,0.18)_0%,rgba(255,248,246,0.2)_36%,rgba(255,244,241,0.18)_68%,rgba(255,246,243,0.24)_100%)]" />
         </div>
       </div>
       <Container>
-        <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-          <div className="reveal-up relative flex flex-col gap-8 py-4 text-brand-charcoal md:-mt-14 md:py-8 lg:-mt-20">
+        <div className="grid items-center gap-8 md:gap-10 lg:grid-cols-[1.1fr_0.9fr]">
+          <div className="reveal-up relative flex flex-col gap-6 py-3 text-brand-charcoal md:-mt-14 md:gap-8 md:py-8 lg:-mt-20">
             <span className="inline-flex w-fit rounded-full border border-brand-red/15 bg-white/70 px-4 py-1 text-sm font-semibold uppercase tracking-[0.28em] text-brand-red">
               Har Din Surakshit
             </span>
             <div className="max-w-3xl">
-              <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-brand-charcoal sm:text-5xl lg:text-7xl">
+              <h1 className="text-3xl font-extrabold leading-tight tracking-tight text-brand-charcoal sm:text-5xl lg:text-7xl">
                 Reliable Wires for a Safer Tomorrow
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-black/78 md:text-xl">
@@ -76,7 +92,9 @@ export function HeroSection() {
             </div>
 
             <div className="flex flex-col gap-4 sm:flex-row">
-              <PrimaryButton href="#contact">Get Quote</PrimaryButton>
+              <PrimaryButton href="https://wa.me/919315946113?text=Hello%20Gen-5%2C%20I%20need%20a%20quote.">
+                Get Quote
+              </PrimaryButton>
               <SecondaryButton href="/products">Explore Products</SecondaryButton>
             </div>
 
@@ -94,8 +112,8 @@ export function HeroSection() {
 
           <div className="reveal-up-delay relative">
             <div className="absolute -left-8 top-14 hidden h-24 w-24 rounded-full bg-brand-red/10 blur-2xl md:block" />
-            <div className="relative overflow-hidden rounded-[2rem] border border-black/8 bg-white/92 p-5 shadow-soft md:p-7">
-              <div className="relative overflow-hidden rounded-[1.8rem] border border-black/6 bg-[linear-gradient(135deg,#fffdfc_0%,#fff4f1_52%,#ffe3dc_100%)] p-6 section-pattern">
+            <div className="relative overflow-hidden rounded-[2rem] border border-black/8 bg-white/92 p-4 shadow-soft md:p-7">
+              <div className="relative overflow-hidden rounded-[1.8rem] border border-black/6 bg-[linear-gradient(135deg,#fffdfc_0%,#fff4f1_52%,#ffe3dc_100%)] p-4 section-pattern md:p-6">
                 <div className="flex flex-wrap items-start justify-between gap-4">
                   <div>
                     <p className="text-2xl font-extrabold text-brand-charcoal">
@@ -108,8 +126,8 @@ export function HeroSection() {
                 </div>
 
                 <div className="mt-6 grid gap-4">
-                  <div className="relative overflow-hidden rounded-[1.6rem] border border-black/6 bg-white p-4 shadow-soft">
-                    <div className="relative h-[26rem] overflow-hidden rounded-[1.2rem] bg-white">
+                  <div className="relative overflow-hidden rounded-[1.6rem] border border-black/6 bg-white p-3 shadow-soft md:p-4">
+                    <div className="relative h-[18rem] overflow-hidden rounded-[1.2rem] bg-white sm:h-[22rem] md:h-[26rem]">
                       {showcaseSlides.map((slide, index) => (
                         <div
                           key={slide.src}

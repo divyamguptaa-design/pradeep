@@ -131,15 +131,15 @@ export function ProductCarouselSection() {
   return (
     <section className="pb-20">
       <Container>
-        <div className="overflow-hidden rounded-[2rem] border border-black/6 bg-white shadow-soft">
-          <div className="flex flex-col gap-4 border-b border-black/6 bg-white px-5 py-4 lg:flex-row lg:items-center lg:justify-between lg:px-8">
-            <div className="flex flex-wrap gap-3 text-sm font-semibold text-black/72">
+        <div className="mx-2 overflow-hidden rounded-[2rem] border border-black/6 bg-white shadow-soft sm:mx-0">
+          <div className="flex flex-col gap-3 border-b border-black/6 bg-white px-2 py-3 sm:gap-4 sm:px-4 sm:py-4 lg:flex-row lg:items-center lg:justify-between lg:px-8">
+            <div className="flex flex-wrap gap-2 text-[11px] font-semibold text-black/72 sm:gap-3 sm:text-sm">
               {quickLinks.map((label) => (
                 <button
                   key={label}
                   type="button"
                   onClick={() => handleQuickLinkClick(label)}
-                  className={`rounded-full border px-4 py-2 transition hover:-translate-y-0.5 ${quickLinkStyles[quickLinks.indexOf(label)]}`}
+                  className={`rounded-full border px-3 py-1.5 transition hover:-translate-y-0.5 sm:px-4 sm:py-2 ${quickLinkStyles[quickLinks.indexOf(label)]}`}
                 >
                   {label}
                 </button>
@@ -148,16 +148,16 @@ export function ProductCarouselSection() {
 
             <Link
               href="/products"
-              className="w-full max-w-xl rounded-full border border-black/8 bg-brand-sand px-5 py-3 text-sm text-black/45 transition hover:border-brand-red/30 hover:text-brand-charcoal"
+              className="w-full max-w-xl rounded-full border border-black/8 bg-brand-sand px-3 py-2 text-[10px] text-black/45 transition hover:border-brand-red/30 hover:text-brand-charcoal sm:px-5 sm:py-3 sm:text-sm"
             >
               Search product categories, cable types, or installation use cases
             </Link>
           </div>
 
-          <div className="relative overflow-hidden bg-[radial-gradient(circle_at_center,rgba(229,57,53,0.12),transparent_28%),linear-gradient(135deg,#fffdfc_0%,#fff7f4_38%,#ffefeb_100%)] p-5 md:p-8">
+          <div className="relative overflow-hidden bg-[radial-gradient(circle_at_center,rgba(229,57,53,0.12),transparent_28%),linear-gradient(135deg,#fffdfc_0%,#fff7f4_38%,#ffefeb_100%)] p-2 sm:p-5 md:p-8">
             <div className="grid items-center gap-8 xl:grid-cols-[0.95fr_1.05fr]">
-              <div className="relative overflow-hidden rounded-[1.8rem] border border-black/8 bg-white/80 p-4 md:p-6">
-                <div className="relative h-[280px] overflow-hidden rounded-[1.5rem] bg-brand-sand md:h-[430px]">
+              <div className="relative overflow-hidden rounded-[1.8rem] border border-black/8 bg-white/80 p-2 sm:p-3 md:p-6">
+                <div className="relative h-[165px] max-w-[190px] overflow-hidden rounded-[1.5rem] bg-brand-sand sm:h-[260px] sm:max-w-none md:h-[430px]">
                   <Image
                     key={activeSlide.image}
                     src={activeSlide.image}
@@ -165,14 +165,14 @@ export function ProductCarouselSection() {
                     fill
                     priority={activeIndex === 0}
                     sizes="(max-width: 1280px) 100vw, 42vw"
-                    className="object-contain bg-white/90 p-4 transition duration-500"
+                    className="object-contain bg-white/90 p-1.5 transition duration-500 sm:p-4 md:object-cover md:bg-transparent md:p-0"
                   />
                 </div>
-                <div className="absolute bottom-8 left-8 right-8 flex items-center justify-between">
+                <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between sm:bottom-6 sm:left-6 sm:right-6">
                   <button
                     type="button"
                     onClick={goToPreviousSlide}
-                    className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-black/10 bg-white/92 text-brand-charcoal shadow-sm transition hover:border-brand-red/35 hover:text-brand-red"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-black/10 bg-white/92 text-brand-charcoal shadow-sm transition hover:border-brand-red/35 hover:text-brand-red sm:h-12 sm:w-12"
                     aria-label="Previous slide"
                   >
                     <ArrowRightIcon className="h-4 w-4 rotate-180" />
@@ -180,7 +180,7 @@ export function ProductCarouselSection() {
                   <button
                     type="button"
                     onClick={goToNextSlide}
-                    className="inline-flex h-12 w-12 items-center justify-center rounded-full border border-black/10 bg-white/92 text-brand-charcoal shadow-sm transition hover:border-brand-red/35 hover:text-brand-red"
+                    className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-black/10 bg-white/92 text-brand-charcoal shadow-sm transition hover:border-brand-red/35 hover:text-brand-red sm:h-12 sm:w-12"
                     aria-label="Next slide"
                   >
                     <ArrowRightIcon className="h-4 w-4" />
@@ -188,28 +188,28 @@ export function ProductCarouselSection() {
                 </div>
               </div>
 
-              <div className="space-y-6 text-brand-charcoal">
-                <div className="flex flex-wrap items-center gap-3">
-                  <span className="rounded-full border border-black/8 bg-white/80 px-4 py-1 text-sm font-semibold uppercase tracking-[0.22em]">
+              <div className="space-y-6 text-brand-charcoal px-1 sm:px-0">
+                <div className="flex flex-wrap items-center gap-2 sm:gap-3">
+                  <span className="rounded-full border border-black/8 bg-white/80 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.22em] sm:px-4 sm:text-sm">
                     Featured Carousel
                   </span>
-                  <span className="rounded-full bg-brand-red px-4 py-1 text-sm font-bold text-white">
+                  <span className="rounded-full bg-brand-red px-3 py-1 text-[10px] font-bold text-white sm:px-4 sm:text-sm">
                     {activeSlide.category}
                   </span>
                 </div>
 
-                <h2 className="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight md:text-5xl">
+                <h2 className="hidden max-w-3xl text-base font-extrabold leading-snug tracking-tight sm:block sm:text-2xl md:text-5xl">
                   {activeSlide.title}
                 </h2>
-                <p className="max-w-2xl text-base leading-8 text-black/68 md:text-lg">
+                <p className="hidden max-w-2xl text-[10px] leading-5 text-black/68 sm:block sm:text-sm md:text-lg">
                   {activeSlide.description}
                 </p>
 
-                <div className="flex flex-wrap gap-3">
+                <div className="flex flex-wrap gap-2 sm:gap-3">
                   {activeSlide.badges.map((badge, index) => (
                     <span
                       key={badge}
-                      className={`rounded-full border px-4 py-2 text-sm font-semibold text-brand-charcoal ${
+                      className={`rounded-full border px-3 py-1.5 text-[10px] font-semibold text-brand-charcoal sm:px-4 sm:py-2 sm:text-sm ${
                         index === 0
                           ? "border-brand-red/15 bg-brand-red/8"
                           : index === 1
@@ -222,16 +222,23 @@ export function ProductCarouselSection() {
                   ))}
                 </div>
 
-                <div className="rounded-[1.5rem] border border-brand-red/25 bg-brand-red/10 p-5">
-                  <p className="text-sm font-bold uppercase tracking-[0.2em] text-brand-red">
+                <div className="hidden rounded-[1.5rem] border border-brand-red/25 bg-brand-red/10 p-3 sm:block sm:p-5">
+                  <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-brand-red sm:text-sm">
                     Spotlight
                   </p>
-                  <p className="mt-2 text-lg font-semibold text-brand-charcoal">{activeSlide.offer}</p>
+                  <p className="mt-2 text-xs font-semibold text-brand-charcoal sm:text-base md:text-lg">
+                    {activeSlide.offer}
+                  </p>
                 </div>
 
-                <div className="flex flex-col gap-3 sm:flex-row">
-                  <PrimaryButton href="/products">Explore Catalog</PrimaryButton>
-                  <SecondaryButton href="https://wa.me/919315946113?text=Hello%20Gen-5%2C%20I%20need%20a%20quote.">
+                <div className="flex flex-col gap-2 pr-4 sm:flex-row sm:gap-3 sm:pr-0">
+                  <PrimaryButton href="/products" className="w-1/2 max-w-[190px] px-4 py-2 text-left text-xs sm:w-auto sm:px-6 sm:py-3 sm:text-sm">
+                    Explore Catalog
+                  </PrimaryButton>
+                  <SecondaryButton
+                    href="https://wa.me/919315946113?text=Hello%20Gen-5%2C%20I%20need%20a%20quote."
+                    className="w-1/2 max-w-[190px] px-4 py-2 text-left text-xs sm:w-auto sm:px-6 sm:py-3 sm:text-sm"
+                  >
                     Get Quote Today
                   </SecondaryButton>
                 </div>
@@ -255,7 +262,7 @@ export function ProductCarouselSection() {
                   </Link>
                 </div>
 
-                <div className="grid gap-3 sm:grid-cols-3">
+                <div className="hidden gap-3 sm:grid sm:grid-cols-3">
                   {slides.map((slide, index) => (
                     <button
                       key={`${slide.category}-card`}

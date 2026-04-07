@@ -43,7 +43,9 @@ export function SiteNavbar() {
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
-          <PrimaryButton href="/contact">Get Quote</PrimaryButton>
+          <PrimaryButton href="https://wa.me/919315946113?text=Hello%20Gen-5%2C%20I%20need%20a%20quote.">
+            Get Quote
+          </PrimaryButton>
         </div>
 
         <button
@@ -70,7 +72,9 @@ export function SiteNavbar() {
                 {link.label}
               </Link>
             ))}
-            <PrimaryButton href="/contact">Contact Now</PrimaryButton>
+            <PrimaryButton href="https://wa.me/919315946113?text=Hello%20Gen-5%2C%20I%20need%20a%20quote.">
+              Contact Now
+            </PrimaryButton>
           </Container>
         </div>
       ) : null}
